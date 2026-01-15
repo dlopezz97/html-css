@@ -1,0 +1,1 @@
+Este repo solo da una muestra de una postal sencilla construida con html con esitlos de css aplicados para mejorar la visualizacion

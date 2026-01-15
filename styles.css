@@ -1,0 +1,24 @@
+body{
+    background-image: url("WhatsApp\ Image\ 2026-01-15\ at\ 10.29.23\ AM.jpeg"); /* Specify the image file path */
+    background-repeat: no-repeat;           /* Prevents the image from repeating */
+    background-size:50%; 
+    background-position: center center;
+    background-attachment: fixed;
+    background-color: rgb(61, 116, 235)
+}
+p{
+    text-align: right;
+    display: grid;
+    color: aliceblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+strong{
+    font-family: cursive;
+    
+}
+footer{
+    display: grid;
+    grid-row: -1;
+    text-align: center;
+    color: aliceblue;
+}
